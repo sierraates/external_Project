@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+}
+
+
+.boldonse-regular {
+  font-family: "Boldonse", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+header {
+  background-image: url("pics/pink_heart.jpg");
+  background-repeat: no-repeat;
+ padding: 5px;
+ position: relative;
+ height: 150px;
+}
+
+
+h1 span {
+    display: block;
+    font-size: 2.75rem;
+}
+
+h1 {
+  position: absolute;
+  right: 15%; /* Moves text to the right */
+  top: 15%;
+  color:#ffffff;
+  font-size: 2.5rem;
+}
+
+main {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+main section {
+    flex: 1 1 33%;
+    padding: 15px;
+}
+
+img {
+max-width: 100%;
+}
+
+footer {
+  background-color: #F2C9D8; 
+  color: #ffffff;   
+  padding: 5px;  
+  text-align: left;     
+}
+
+@media (min-width: 850px) {
+  main{
+    grid-template-columns: 6fr 6fr;
+    grid-template-areas:
+ "history first-meal"
+ "origin celebration"
+"squanto squanto"
+
+  }
+
+}
+@media (max-width: 600px) {
+  main{
+    display: block;
+  }
+}
